@@ -1,7 +1,7 @@
 function Navbar() {
   return (
     <>
-      <div className="flex gap-11 fixed bottom-0 w-full block p-4">
+      <div className="flex gap-11 fixed bottom-0 w-full block p-4 bg-white">
         <div className="flex flex-col items-center justify-center">
           <svg
             xmlns="http://www.w3.org/2000/svg"

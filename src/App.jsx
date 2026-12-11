@@ -9,8 +9,8 @@ function App() {
       <section className="min-h-screen w-full overflow-x-hidden bg-gray-100 p-4 h-full">
         <Header />
         <Main />
-        <Navbar />
       </section>
+      <Navbar />
     </>
   );
 }

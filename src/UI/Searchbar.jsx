@@ -17,7 +17,11 @@ function Searchbar() {
               clip-rule="evenodd"
             />
           </svg>
-          <input type="text " placeholder="health package" />
+          <input
+            className="border-none focus:outline-none"
+            type="text "
+            placeholder="health package"
+          />
         </div>
         <div className="w-12 px-3 py-2 bg-gray-100 rounded-xl">
           <svg
